@@ -1,0 +1,13 @@
+
+E_coat_ui/vtkModel/
+E_coat_ui/models/
+E_coat_ui/__pycache__/
+E_coat_ui/function/__pycache__/
+E_coat_ui/panels/__pycache__/
+E_coat_ui/subpage/__pycache__/
+E_coat_ui/.idea/
+E_coat_ui/dataconfig/__pycache__/
+sim_Agent/function/__pycache__
+sim_Agent/__pycache__
+sim_Agent/cache
+.clean_xpl/

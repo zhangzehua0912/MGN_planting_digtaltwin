@@ -1,0 +1,10 @@
+{
+  "bath_info": "正常 (pH 4.5)",
+  "mat_info": "MAT-2024",
+  "cur_info": "15.4 A",
+  "time_info": "45 s",
+  "done": "1,242 件",
+  "pending": "11 件",
+  "abnormal": "3 件",
+  "run_status": "当前设备状态: 正常运行"
+}
